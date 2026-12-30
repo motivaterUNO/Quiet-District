@@ -19,14 +19,6 @@ A calm, rainy, PS1-style first-person game written in Python with Pygame and Mod
 ```
 pip install pygame moderngl
 ```
-
-## Running the game
-
-```
-cd "Quiet District"
-python "Quiet District.py"
-```
-
 Keep `loop.wav` in the same folder as the game. Click inside the game window to capture the mouse.
 
 ## Controls
