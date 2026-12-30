@@ -23,7 +23,7 @@ pip install pygame moderngl
 ## Running the game
 
 ```
-cd "FOLDER_NAME"
+cd "Quiet District"
 python "Quiet District.py"
 ```
 
