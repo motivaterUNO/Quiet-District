@@ -27,7 +27,7 @@ cd "FOLDER_NAME"
 python "Quiet District.py"
 ```
 
-Keep `loop.wav` in the same folder as the script. Click inside the game window to capture the mouse.
+Keep `loop.wav` in the same folder as the game. Click inside the game window to capture the mouse.
 
 ## Controls
 
