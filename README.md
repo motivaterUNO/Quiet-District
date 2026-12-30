@@ -1,6 +1,6 @@
 # Quiet District
 
-A calm, rainy, PS1-style first-person game written in Python with Pygame and ModernGL. Walk through an abandoned city, step inside an open house and find out what's down below.
+A calm, rainy, PS1-style first-person game written in Python with Pygame and ModernGL.
 
 > You're welcome to use this game as a base for your own project and to improve it.
 
